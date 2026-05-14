@@ -13,7 +13,7 @@ Web Server: http://webs.iiitd.edu.in/raghava/vaxinpad/
 Nagpal, G., Chaudhary, K., Agrawal, P., and Raghava, G. P. S. Computer-aided prediction of antigen presenting cell modulators for designing peptide-based vaccine adjuvants. Journal of Translational Medicine, 16, 181, 2018.
 https://doi.org/10.1186/s12967-018-1560-1
 
-This tool and dataset is also available on Zenodo at 
+This tool and dataset is also available on Zenodo at https://doi.org/10.5281/zenodo.20179832
 
 
 
